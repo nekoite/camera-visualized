@@ -156,7 +156,7 @@ export const FloatingPanel: React.FC = () => {
     },
     {
       id: 'formulas',
-      label: '光学公式计算 (KaTeX)',
+      label: '物理公式实时计算',
       icon: <Calculator className="w-3.5 h-3.5" />,
     },
     {
@@ -246,7 +246,7 @@ export const FloatingPanel: React.FC = () => {
                 }`}
               >
                 <Calculator className="w-3.5 h-3.5" />
-                <span>物理公式与实时计算 (KaTeX)</span>
+                <span>物理公式实时计算</span>
               </button>
 
               <button
